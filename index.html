@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gaspar Azarias Sitoe | Técnico de Suporte Informático</title>
+  <meta name="description" content="Portfólio de Gaspar Azarias Sitoe, estudante de Técnico de Suporte Informático no ITEC.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#inicio"><span class="brand-mark">GS</span> Gaspar Sitoe</a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-check" aria-label="Abrir menu">
+      <label for="menu-toggle" class="menu-btn" aria-hidden="true"><span></span></label>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#sobre">Sobre mim</a>
+        <a href="#formacao">Formação</a>
+        <a href="#competencias">Competências</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#objetivos">Objetivos</a>
+        <a href="#contactos">Contactos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-hello">Olá, eu sou</p>
+          <h1>Gaspar Azarias Sitoe</h1>
+          <p class="hero-text">Estudante de Técnico de Suporte Informático, apaixonado por tecnologia e soluções informáticas.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#projetos">Ver projetos</a>
+            <a class="btn btn-outline" href="#contactos">Falar comigo</a>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <div class="photo"></div>
+          <div class="panel" aria-hidden="true">
+          <p class="panel-title">Verificação do sistema</p>
+          <ul>
+            <li>Hardware montado</li>
+            <li>Sistema operativo instalado</li>
+            <li>Rede configurada</li>
+            <li>Pronto para aprender mais<span class="cursor"></span></li>
+          </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section alt">
+      <div class="container narrow">
+        <h2>Sobre mim</h2>
+        <p>Tenho 18 anos e estudo Técnico de Suporte Informático. Gosto de perceber como os computadores e as redes funcionam por dentro e de usar esse conhecimento para ajudar pessoas.</p>
+        <p>Acredito na aprendizagem contínua: cada equipamento e cada avaria são uma oportunidade de aprender algo novo. Quando surge um problema tecnológico, procuro compreender a causa, testar com método e encontrar uma solução clara.</p>
+      </div>
+    </section>
+
+    <section id="formacao" class="section">
+      <div class="container">
+        <h2>Formação académica</h2>
+        <dl class="facts">
+          <div><dt>Instituição</dt><dd>ITEC</dd></div>
+          <div><dt>Curso</dt><dd>Técnico de Suporte Informático</dd></div>
+          <div><dt>Idade</dt><dd>18 anos</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="competencias" class="section alt">
+      <div class="container">
+        <h2>Competências técnicas</h2>
+        <ul class="skills">
+          <li>Montagem e manutenção de computadores</li>
+          <li>Instalação de sistemas operativos</li>
+          <li>Redes informáticas</li>
+          <li>Configuração de routers e switches</li>
+          <li>Windows e Linux</li>
+          <li>Microsoft Office</li>
+          <li>HTML e CSS</li>
+          <li>Diagnóstico e resolução de problemas técnicos</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projetos" class="section">
+      <div class="container">
+        <h2>Projetos</h2>
+        <p class="lead">Trabalhos realizados em contexto de formação ou criados para demonstrar competências. Cada cartão indica o tipo de projeto.</p>
+
+        <div class="projects">
+
+          <article class="card">
+            <div class="art">
+              <svg viewBox="0 0 120 80" role="img" aria-label="Ilustração de um computador desktop">
+                <rect x="40" y="8" width="40" height="64" rx="4"/>
+                <circle cx="60" cy="28" r="8"/>
+                <path d="M60 20v-3M60 36v3M52 28h-3M68 28h3M48 52h24M48 60h24"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="tag">Projeto académico</span>
+              <h3>Montagem e manutenção de computadores</h3>
+              <p>Montagem de um computador componente a componente, seguida de limpeza, testes e manutenção preventiva.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="art">
+              <svg viewBox="0 0 120 80" role="img" aria-label="Ilustração de uma rede com um switch e três computadores">
+                <rect x="45" y="8" width="30" height="14" rx="3"/>
+                <path d="M60 22v12M20 34h80M20 34v12M60 34v12M100 34v12"/>
+                <rect x="8" y="46" width="24" height="16" rx="2"/>
+                <rect x="48" y="46" width="24" height="16" rx="2"/>
+                <rect x="88" y="46" width="24" height="16" rx="2"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="tag">Projeto académico</span>
+              <h3>Implementação de uma rede LAN</h3>
+              <p>Planeamento e configuração de uma rede local de pequena dimensão, com endereçamento IP e ligação de equipamentos.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="art">
+              <svg viewBox="0 0 120 80" role="img" aria-label="Ilustração de uma janela de sistema operativo">
+                <rect x="26" y="8" width="68" height="46" rx="4"/>
+                <path d="M60 8v46M26 31h68M46 66h28M60 54v12"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="tag">Projeto académico</span>
+              <h3>Instalação e configuração do Windows</h3>
+              <p>Instalação do sistema operativo, criação de contas, atualização de drivers e configurações básicas de segurança.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="art">
+              <svg viewBox="0 0 120 80" role="img" aria-label="Ilustração de uma página web num navegador">
+                <rect x="16" y="8" width="88" height="60" rx="5"/>
+                <path d="M16 22h88M28 36h32M28 46h50M28 56h24"/>
+                <rect x="72" y="32" width="22" height="24" rx="2"/>
+                <circle cx="24" cy="15" r="1.5"/><circle cx="31" cy="15" r="1.5"/><circle cx="38" cy="15" r="1.5"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="tag">Projeto demonstrativo</span>
+              <h3>Desenvolvimento de um website</h3>
+              <p>Página web criada com HTML e CSS para praticar estrutura, estilo e design adaptado a telemóveis e computadores.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="art">
+              <svg viewBox="0 0 120 80" role="img" aria-label="Ilustração de uma tabela de inventário">
+                <rect x="20" y="10" width="80" height="60" rx="4"/>
+                <path d="M20 26h80M20 42h80M20 56h80M48 26v44M74 26v44"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="tag">Projeto demonstrativo</span>
+              <h3>Sistema de gestão de inventário informático</h3>
+              <p>Modelo de registo de equipamentos, com identificação, localização e estado de cada item, para facilitar o controlo.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="art">
+              <svg viewBox="0 0 120 80" role="img" aria-label="Ilustração de um monitor com um visto de confirmação">
+                <rect x="22" y="8" width="76" height="48" rx="4"/>
+                <path d="M46 68h28M60 56v12M44 32l11 11 21-21"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="tag">Projeto académico</span>
+              <h3>Diagnóstico e suporte técnico</h3>
+              <p>Identificação de avarias de hardware e software, com registo do problema, da causa e da solução aplicada.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="objetivos" class="section dark">
+      <div class="container">
+        <h2>Objetivos profissionais</h2>
+        <p class="lead">Quero crescer na área da informática e entrar no mercado de trabalho com uma base sólida.</p>
+        <div class="goals">
+          <div><h3>Suporte técnico</h3><p>Atender utilizadores com clareza e resolver problemas com rapidez.</p></div>
+          <div><h3>Redes informáticas</h3><p>Aprofundar a configuração, a gestão e a resolução de problemas em redes.</p></div>
+          <div><h3>Manutenção</h3><p>Manter equipamentos em bom estado e prevenir avarias.</p></div>
+          <div><h3>Segurança informática</h3><p>Aprender a proteger sistemas, redes e dados.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contactos" class="section alt">
+      <div class="container">
+        <h2>Contactos</h2>
+        <p class="lead">Disponível para conversar sobre oportunidades de estágio, trabalho e aprendizagem.</p>
+        <div class="contacts">
+
+          <a class="contact" href="mailto:GasparSitoe@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <span><strong>Email</strong>GasparSitoe@gmail.com</span>
+          </a>
+
+          <a class="contact" href="tel:+258876545679">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+            <span><strong>Telefone</strong>857266783</span>
+          </a>
+
+          <a class="contact" href="https://wa.me/258857266783" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.3 18.8z"/><path d="M9 9c0 3 3 6 6 6l1-2-2-1-1 .7a4 4 0 0 1-2-2l.7-1-1-2z"/></svg>
+            <span><strong>WhatsApp</strong>857266783</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Gaspar Azarias Sitoe. Estudante de Técnico de Suporte Informático, ITEC.</p>
+      <a href="#inicio">Voltar ao topo</a>
+    </div>
+  </footer>
+
+</body>
+</html>
